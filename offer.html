@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/main.css?v=20261220-projects">
 
-    <title>Предложить свою помощь — НКО Карелии</title>
+    <title>Предложить свою помощь — НКО Карелии</title>
 </head>
 <body>
-<div class="page-container page-inner page-offer" id="top">
+<div class="page-container page-inner structure page-offer" id="top">
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="trees" viewBox="0 0 62 48">
     <path fill="#068fed" d="M1 38l7-12H4l8-15 8 15h-4l6 10z"></path>
@@ -41,15 +41,23 @@
     </div>
 </header>
 
-    <main class="page">
-        <div class="page__inner">
-<div class="layout-inner"><nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span> / </span><a href="help.html">Как помочь</a><span> / </span><span>Предложить свою помощь</span></nav></div><div class="layout-inner"><div class="intro"><h1>Предложить свою помощь</h1><p>Пробный сценарий для обсуждения. Публикация предложений пока недоступна.</p></div></div><section class="page__item"><div class="layout-inner"><div class="article-layout article-layout_two"><article class="article-layout__main"><div class="form-panel"><h2>Чем вы можете помочь?</h2><p>Демонстрация. Используйте вымышленные данные. Ничего не сохраняется и не отправляется.</p><form class="demo-form"><label>Вид помощи<select><option>Вещи</option><option>Время</option><option>Навыки</option></select></label><label>Описание<textarea required></textarea></label><label>Город<input required></label><label>Когда удобно<input></label><label>Ваше имя<input required></label><label>Телефон или электронная почта<input required></label><label class="checkbox"><input type="checkbox" required> Согласен на обработку персональных данных</label><button class="btn btn_primary">На модерацию</button><p role="status"></p></form></div></article><aside class="panel"><h3>Как это работает</h3><p>Вы описываете предложение. После проверки координатор может подобрать организацию и уточнить, как вас связать.</p><p>Пока можно выбрать организацию самостоятельно.</p><a class="btn btn_outline" href="catalog.html">Открыть каталог <span class="arrow" aria-hidden="true">↗</span></a></aside></div></div></section>
-        </div>
-    </main>
+    <main class="page structure-main"><div class="layout-inner structure-content ">
+<nav class="breadcrumbs" aria-label="Хлебные крошки"><ol><li><a href="index.html">Главная</a></li><li><a href="help.html">Как помочь</a></li><li aria-current="page">Предложить свою помощь</li></ol></nav>
+<div class="intro"><div><h1>Предложить свою помощь</h1><p>Пробный сценарий для обсуждения. Публикация предложений пока недоступна.</p></div></div><div class="split"><form class="panel demo" method="dialog" autocomplete="off">
+      <h2>Чем вы можете помочь?</h2>
+      <p class="note">Демонстрация. Используйте вымышленные данные. Ничего не сохраняется и не отправляется.</p>
+      <label>Вид помощи<select><option>Вещи</option><option>Время</option><option>Навыки</option></select></label>
+     <label>Описание<textarea rows="4" required placeholder="Расскажите о своём предложении"></textarea></label><label>Город<input type="text" autocomplete="off" required></label><label>Когда удобно<input type="text" autocomplete="off" required></label><label>Ваше имя<input type="text" autocomplete="off" required></label><label>Телефон или электронная почта<input data-contact required placeholder="+7 (___) ___-__-__ или email" autocapitalize="none" spellcheck="false"></label>
+      <label class="agree"><input type="checkbox" required>Даю согласие на обработку данных, которые указываю в этой форме.</label>
+      <button class="btn btn_primary" type="submit">На модерацию</button>
+      <p role="status" tabindex="-1"></p>
+      
+    </form><aside class="story"><div class="community meeting" aria-hidden="true"></div><h2>Как это работает</h2><p>Вы описываете предложение. После проверки координатор может подобрать организацию и уточнить, как вас связать.</p><p>Пока можно выбрать организацию самостоятельно.</p><a class="btn btn_outline btn_transparent" href="catalog.html">Открыть каталог</a></aside></div>
+</div></main>
 <footer class="home-footer" id="contacts">
     <div class="layout-inner home-footer__inner">
         <a class="logo" href="index.html"><img src="img/logo/logo-compact-color.svg" alt="НКО Карелии"></a>
-        <div><h3>О платформе</h3><p>Здесь жители Карелии знакомятся с местными организациями и находят возможности помочь.</p><p>Оператор — АНО ЦТТИ «Фабрика создателей» · ИНН 1000025014</p></div>
+        <div><h3>О платформе</h3><p>Здесь жители Карелии знакомятся с местными организациями и находят возможности помочь.</p><p>Оператор — АНО ЦТТИ «Фабрика создателей»<br>ИНН 1000025014</p></div>
         <div class="home-footer__nav"><a href="catalog.html">Организации</a><a href="help.html">Как помочь</a><a href="projects.html">Проекты</a><a href="join.html">Для НКО</a></div>
         <div class="home-footer__nav"><a href="about.html">О платформе</a><a href="news.html">Новости и мероприятия</a><a href="login.html">Личный кабинет</a><a href="#top">Наверх ↑</a></div>
     </div>
@@ -57,20 +65,6 @@
 </footer>
 
 </div>
-<dialog class="trust-info" aria-labelledby="trust-title">
-    <form method="dialog"><button class="dialog__close" aria-label="Закрыть">×</button></form>
-    <h3 id="trust-title">Что означает статус «Проверена»?</h3>
-    <p>В макете это пример статуса. Проверка конкретной организации не подтверждена.</p>
-    <p>Предлагаем показывать знак после того, как модератор сверит сведения в реестре, документы и контакты НКО.</p>
-    <p>Статус относится к данным организации. Он не гарантирует выполнения каждого проекта.</p>
-</dialog>
 <script src="js/main.js" defer></script>
-<dialog class="trust-info report-dialog" aria-labelledby="report-title">
-    <form method="dialog"><button class="dialog__close" aria-label="Закрыть">×</button></form>
-    <h3 id="report-title">Пожаловаться</h3>
-    <p>Демонстрация. Используйте вымышленные данные. Ничего не сохраняется и не отправляется.</p>
-    <form class="demo-form"><label>Причина обращения<textarea required></textarea></label><button class="btn btn_primary">Отправить</button><p role="status"></p></form>
-</dialog>
-
 </body>
 </html>

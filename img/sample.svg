@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1075" viewBox="0 0 760 1075">
+<rect width="760" height="1075" fill="white"/>
+<g fill="#102849" font-family="Arial, sans-serif">
+<path fill="#1078ba" d="M75 68h36v36H75zM121 68h36v36h-36z"/>
+<text x="179" y="95" font-size="21" letter-spacing="3">НКО КАРЕЛИИ</text>
+<text x="685" y="95" font-size="19" text-anchor="end">ОБРАЗЕЦ</text>
+<path stroke="#aac4df" d="M75 135h610M75 962h610"/>
+<text x="75" y="245" font-family="Georgia,serif" font-size="49" font-weight="bold">Отчёт о деятельности</text>
+<text x="75" y="299" font-size="26">Открытая мастерская</text>
+<g font-size="27" font-weight="bold"><text x="75" y="410">01   Образование</text><text x="75" y="610">02   Волонтёрство</text></g>
+<g font-size="24">
+<text x="75" y="465">На занятиях участники изучают электронику,</text><text x="75" y="502">собирают схемы и работают над проектами.</text>
+<text x="75" y="665">Наставники помогают подготовить материалы</text><text x="75" y="702">и проводят практические занятия.</text>
+</g>
+<rect x="75" y="796" width="610" height="92" fill="#e1efff"/>
+<text x="100" y="850" font-size="23">Демонстрационный документ для макета</text>
+<text x="75" y="1006" font-size="19">Пример оформления</text><text x="667" y="1006" font-size="19">1</text>
+</g></svg>

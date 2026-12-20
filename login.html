@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/main.css?v=20261220-projects">
 
-    <title>Вход в кабинет НКО — НКО Карелии</title>
+    <title>Вход в кабинет НКО — НКО Карелии</title>
 </head>
 <body>
-<div class="page-container page-inner page-login" id="top">
+<div class="page-container page-inner structure page-login" id="top">
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="trees" viewBox="0 0 62 48">
     <path fill="#068fed" d="M1 38l7-12H4l8-15 8 15h-4l6 10z"></path>
@@ -41,15 +41,43 @@
     </div>
 </header>
 
-    <main class="page">
-        <div class="page__inner">
-<div class="layout-inner"><nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span> / </span><span>Вход в кабинет НКО</span></nav><div class="intro"><h1>Вход в кабинет НКО</h1></div></div><section class="page__item page__item_listing"><div class="layout-inner"><div class="form-panel form-panel_narrow"><p>Демонстрация. Используйте вымышленные данные. Ничего не сохраняется и не отправляется.</p><form class="demo-form"><label>Электронная почта<input type="email" required></label><label>Пароль<input type="password" required></label><a href="recover.html">Забыли пароль?</a><button class="btn btn_primary">Войти</button><p role="status"></p></form><a href="register.html">Зарегистрироваться</a><br><a href="help.html">Помочь без регистрации →</a></div></div></section>
-        </div>
-    </main>
+    <main class="page structure-main"><div class="layout-inner structure-content ">
+<nav class="breadcrumbs" aria-label="Хлебные крошки"><ol><li><a href="index.html">Главная</a></li><li aria-current="page">Вход в кабинет НКО</li></ol></nav>
+
+    <div class="split auth"><div class="panel login">
+      <h1>Вход в кабинет НКО</h1>
+      <p class="note">Демонстрация. Используйте вымышленные данные. Ничего не сохраняется и не отправляется.</p>
+      <div class="login_methods" role="group" aria-label="Способ входа">
+        <button aria-controls="mail" aria-pressed="true">По почте</button>
+        <button aria-controls="phone" aria-pressed="false">По телефону</button>
+      </div>
+      <form class="demo" id="mail" method="dialog" autocomplete="off">
+        <label>Электронная почта<input type="email" autocomplete="off" required></label><label>Пароль<input type="password" autocomplete="off" required></label>
+        <a href="recover.html">Забыли пароль?</a>
+        <button class="btn btn_primary">Войти</button>
+        <p role="status" tabindex="-1"></p>
+      </form>
+      <form id="phone" method="dialog" autocomplete="off" hidden>
+        <label>Номер телефона<input type="tel" placeholder="+7 (___) ___-__-__" required></label>
+        <button type="button" hidden>Изменить номер</button>
+        <label hidden>Код из СМС<input inputmode="numeric" maxlength="6" disabled required aria-describedby="hint"></label>
+        <p class="note" id="hint" hidden>СМС не отправляется. Введите тестовый код <b>123456</b>.</p>
+        <button class="btn btn_primary" type="submit">Получить код</button>
+        <p role="status" tabindex="-1"></p>
+      </form>
+      <div class="divider">или</div>
+      <button class="btn btn_primary vk" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 5h4c.3 5.3 2.6 8.5 5 9V5h4v5.3C16.3 10 18.1 7.6 19 5h4c-.6 3.1-2.7 5.9-5 7.1 2.6 1.1 4.7 3.6 5.6 6.9h-4.3c-.9-2.6-2.9-4.6-5.3-4.8V19C5.9 19 1.5 13.9 1 5Z"/></svg>
+        Войти через VK ID
+      </button>
+      <p role="status" tabindex="-1"></p>
+      <div class="login_links"><a href="register.html">Зарегистрироваться</a><a href="help.html">Помочь без регистрации →</a></div>
+    </div><div class="community team" aria-hidden="true"></div></div>
+</div></main>
 <footer class="home-footer" id="contacts">
     <div class="layout-inner home-footer__inner">
         <a class="logo" href="index.html"><img src="img/logo/logo-compact-color.svg" alt="НКО Карелии"></a>
-        <div><h3>О платформе</h3><p>Здесь жители Карелии знакомятся с местными организациями и находят возможности помочь.</p><p>Оператор — АНО ЦТТИ «Фабрика создателей» · ИНН 1000025014</p></div>
+        <div><h3>О платформе</h3><p>Здесь жители Карелии знакомятся с местными организациями и находят возможности помочь.</p><p>Оператор — АНО ЦТТИ «Фабрика создателей»<br>ИНН 1000025014</p></div>
         <div class="home-footer__nav"><a href="catalog.html">Организации</a><a href="help.html">Как помочь</a><a href="projects.html">Проекты</a><a href="join.html">Для НКО</a></div>
         <div class="home-footer__nav"><a href="about.html">О платформе</a><a href="news.html">Новости и мероприятия</a><a href="login.html">Личный кабинет</a><a href="#top">Наверх ↑</a></div>
     </div>
@@ -57,20 +85,6 @@
 </footer>
 
 </div>
-<dialog class="trust-info" aria-labelledby="trust-title">
-    <form method="dialog"><button class="dialog__close" aria-label="Закрыть">×</button></form>
-    <h3 id="trust-title">Что означает статус «Проверена»?</h3>
-    <p>В макете это пример статуса. Проверка конкретной организации не подтверждена.</p>
-    <p>Предлагаем показывать знак после того, как модератор сверит сведения в реестре, документы и контакты НКО.</p>
-    <p>Статус относится к данным организации. Он не гарантирует выполнения каждого проекта.</p>
-</dialog>
 <script src="js/main.js" defer></script>
-<dialog class="trust-info report-dialog" aria-labelledby="report-title">
-    <form method="dialog"><button class="dialog__close" aria-label="Закрыть">×</button></form>
-    <h3 id="report-title">Пожаловаться</h3>
-    <p>Демонстрация. Используйте вымышленные данные. Ничего не сохраняется и не отправляется.</p>
-    <form class="demo-form"><label>Причина обращения<textarea required></textarea></label><button class="btn btn_primary">Отправить</button><p role="status"></p></form>
-</dialog>
-
 </body>
 </html>

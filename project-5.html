@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/main.css?v=20261220-projects">
 
-    <title>Школа пайки — НКО Карелии</title>
+    <title>Школа пайки — НКО Карелии</title>
 </head>
 <body>
-<div class="page-container page-inner page-detail" id="top">
+<div class="page-container page-inner structure page-detail" id="top">
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="trees" viewBox="0 0 62 48">
     <path fill="#068fed" d="M1 38l7-12H4l8-15 8 15h-4l6 10z"></path>
@@ -41,15 +41,141 @@
     </div>
 </header>
 
-    <main class="page">
-        <div class="page__inner">
-<div class="layout-inner"><nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span> / </span><a href="projects.html">Проекты</a><span> / </span><span>Школа пайки</span></nav></div><section class="page__item detail-hero"><div class="layout-inner"><div class="detail-hero__grid"><div class="detail-hero__text"><p class="detail-hero__meta">Петрозаводск · Образование</p><h1>Школа пайки</h1><p class=detail-hero__lead>От первой пайки до собственного электронного устройства.</p></div><div class="detail-hero__image photo pic2"></div></div></div></section><section class="page__item"><div class="layout-inner"><div class="article-layout "><article class="article-layout__main"><div class="article-section"><h2>О проекте</h2><div class="article-section__body"><p>Наставник показывает, как обращаться с инструментами и проверять соединения. Участники собирают небольшую световую схему.</p><a class="btn btn_outline" href="org.html">Петрозаводский Хакспейс <span class="arrow" aria-hidden="true">↗</span></a></div></div><div class="article-section"><h2>Как принять участие</h2><div class="article-section__body"><p>Провести занятие по пайке</p><a class="btn btn_primary" href="request-3.html#reply">Откликнуться</a></div></div></article></div></div></section>
+    <main class="page structure-main"><div class="layout-inner structure-content ">
+<nav class="breadcrumbs" aria-label="Хлебные крошки"><ol><li><a href="index.html">Главная</a></li><li><a href="projects.html">Проекты</a></li><li aria-current="page">Школа пайки</li></ol></nav>
+
+    <div class="intro project_intro">
+      <div><small>Петрозаводск · Образование</small><h1>Школа пайки</h1><p>От первой пайки до собственного электронного устройства.</p></div>
+    </div>
+    <div class="project_detail">
+      <article class="project_story">
+        <div class="photo pic2" aria-hidden="true"></div>
+        <section>
+          <h2>О проекте</h2><p>Наставник показывает, как обращаться с инструментами и проверять соединения. Участники собирают небольшую световую схему.</p>
+        </section>
+        <section>
+          <h2>Цели и результаты</h2>
+          <div class="project_milestones">
+            <div><h3>Цели</h3><p>Научить участников безопасно работать с инструментами и проверять соединения.</p></div>
+            <div><h3>Этапы и сроки</h3><p>Знакомство с инструментами, проверка соединений и сборка световой схемы. Даты пока не указаны.</p></div>
+            <div><h3>Результаты</h3><p>Итоги проекта пока не опубликованы.</p></div>
+          </div>
+        </section>
+      </article>
+      <aside class="project_sidebar">
+      <section class="project_side_panel" aria-labelledby="project-organizer">
+        <h2 id="project-organizer">Проект реализует</h2>
+        <div class="project_organizer">
+          <div class="org_mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 8 10-5 10 5-10 5zM6 10v6c3 3 9 3 12 0v-6m4-2v8"/></svg></div>
+          <div><a href="org.html">Петрозаводский Хакспейс</a><p>Петрозаводск</p></div>
         </div>
-    </main>
+        <button type="button" class="btn btn_primary" data-write aria-haspopup="dialog" aria-controls="project-question">Обратиться</button>
+      </section>
+      <section class="project_side_panel project_contacts" aria-labelledby="project-contacts">
+        <h2 id="project-contacts">Контакты</h2>
+        <div class="person"><span aria-hidden="true">ДК</span><div><strong>Денис Климов</strong><p>Координатор волонтёров</p></div></div>
+        <div class="person"><span aria-hidden="true">ПО</span><div><strong>Павел Орлов</strong><p>Ведёт занятия по электронике</p></div></div>
+        <a href="mailto:org3@example.org">org3@example.org</a>
+        <p class="note">Имена и почта приведены для примера.</p>
+      </section>
+      <dialog class="write" id="project-question" aria-label="Задать вопрос о проекте">
+        <form method="dialog"><button type="submit" aria-label="Закрыть">×</button></form>
+        <form class="panel demo" method="dialog" autocomplete="off">
+      <h2>Задать вопрос</h2>
+      <p class="note">Демонстрация. Используйте вымышленные данные. Ничего не сохраняется и не отправляется.</p>
+      <strong>Школа пайки</strong><label>Ваше имя<input type="text" autocomplete="off" required></label><label>Телефон или электронная почта<input data-contact required placeholder="+7 (___) ___-__-__ или email" autocapitalize="none" spellcheck="false"></label><label>Вопрос<textarea rows="4" required placeholder="О чём хотите спросить?"></textarea></label>
+      <label class="agree"><input type="checkbox" required>Даю согласие на обработку данных, которые указываю в этой форме.</label>
+      <button class="btn btn_primary" type="submit">Отправить вопрос</button>
+      <p role="status" tabindex="-1"></p>
+      
+    </form>
+      </dialog>
+    </aside>
+    </div>
+        <section class="selection selection_requests" id="project-help" aria-labelledby="project-help-title">
+      <div class="heading selection_heading">
+        <h2 id="project-help-title">Чем помочь проекту</h2>
+        <a class="home_text_link" href="help.html">Все запросы <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="request_progress_note">На карточках показан пример прогресса.</p>
+      <div class="grid requests">
+        <article class="card selection_request" data-kind="Услуги">
+          <div class="photo pic2" aria-hidden="true"></div>
+          <div class="body">
+            <small class="request_type">Навыками</small>
+            <h3><a href="request-3.html">Провести занятие по пайке</a></h3>
+            <p>Помогите подросткам собрать свою первую электронную схему в мастерской.</p>
+            <p class="request_facts"><strong>Петрозаводск</strong><br>Петрозаводский Хакспейс</p>
+            <div class="request_progress">
+      <p aria-hidden="true"><span>Наставники</span><strong>3 / 5</strong></p>
+      <progress value="3" max="5" aria-label="Наставники" aria-valuetext="3 из 5"></progress>
+    </div>
+            <a class="btn btn_outline btn_transparent" href="request-3.html#reply">Откликнуться</a>
+          </div>
+        </article>
+</div>
+      
+    </section>
+    
+        <section class="selection selection_news" id="project-news" aria-labelledby="project-news-title">
+      <div class="heading selection_heading">
+        <h2 id="project-news-title">Новости проекта</h2>
+        <a class="home_text_link" href="news.html?section=news">Все новости <span aria-hidden="true">→</span></a>
+      </div>
+      
+      <div class="grid selection_news_cards">
+        <article class="card">
+          <div class="photo pic2" aria-hidden="true"></div>
+          <div class="body">
+            <small><time datetime="2026-12-09">9 декабря 2026</time></small>
+            <h3><a href="story-4.html">В Хакспейсе прошёл фестиваль изобретателей</a></h3>
+            <p>Участники мастерской представили свои первые устройства.</p>
+          </div>
+        </article>
+</div>
+      
+    </section>
+        <section class="selection selection_projects" id="related-projects" aria-labelledby="related-projects-title">
+      <div class="heading selection_heading">
+        <h2 id="related-projects-title">Похожие проекты</h2>
+        <a class="home_text_link" href="projects.html">Все проекты <span aria-hidden="true">→</span></a>
+      </div>
+      
+      <div class="home_projects">
+        <article class="home_project">
+          <div class="community robot" aria-hidden="true"></div>
+          <div class="home_project_copy">
+            <small>Образование · Петрозаводск</small>
+            <h3><a href="project.html">Открытая мастерская</a></h3>
+            <p>Подростки собирают роботов вместе с инженерами.</p>
+            <dl class="home_project_facts">
+              <div><dt>Организация:</dt> <dd><a href="org.html">Петрозаводский Хакспейс</a></dd></div>
+              <div><dt>Сроки:</dt> <dd>пока не указаны</dd></div>
+              <div><dt>Статус:</dt> <dd>не подтверждён</dd></div>
+            </dl>
+          </div>
+        </article>
+        <article class="home_project">
+          <div class="photo pic4" aria-hidden="true"></div>
+          <div class="home_project_copy">
+            <small>Культура · Петрозаводск</small>
+            <h3><a href="project-2.html">Студия у озера</a></h3>
+            <p>Бесплатные занятия акварелью для детей.</p>
+            <dl class="home_project_facts">
+              <div><dt>Организация:</dt> <dd><a href="org-5.html">Студия «Палитра»</a></dd></div>
+              <div><dt>Сроки:</dt> <dd>пока не указаны</dd></div>
+              <div><dt>Статус:</dt> <dd>не подтверждён</dd></div>
+            </dl>
+          </div>
+        </article>
+</div>
+      
+    </section>
+</div></main>
 <footer class="home-footer" id="contacts">
     <div class="layout-inner home-footer__inner">
         <a class="logo" href="index.html"><img src="img/logo/logo-compact-color.svg" alt="НКО Карелии"></a>
-        <div><h3>О платформе</h3><p>Здесь жители Карелии знакомятся с местными организациями и находят возможности помочь.</p><p>Оператор — АНО ЦТТИ «Фабрика создателей» · ИНН 1000025014</p></div>
+        <div><h3>О платформе</h3><p>Здесь жители Карелии знакомятся с местными организациями и находят возможности помочь.</p><p>Оператор — АНО ЦТТИ «Фабрика создателей»<br>ИНН 1000025014</p></div>
         <div class="home-footer__nav"><a href="catalog.html">Организации</a><a href="help.html">Как помочь</a><a href="projects.html">Проекты</a><a href="join.html">Для НКО</a></div>
         <div class="home-footer__nav"><a href="about.html">О платформе</a><a href="news.html">Новости и мероприятия</a><a href="login.html">Личный кабинет</a><a href="#top">Наверх ↑</a></div>
     </div>
@@ -57,20 +183,6 @@
 </footer>
 
 </div>
-<dialog class="trust-info" aria-labelledby="trust-title">
-    <form method="dialog"><button class="dialog__close" aria-label="Закрыть">×</button></form>
-    <h3 id="trust-title">Что означает статус «Проверена»?</h3>
-    <p>В макете это пример статуса. Проверка конкретной организации не подтверждена.</p>
-    <p>Предлагаем показывать знак после того, как модератор сверит сведения в реестре, документы и контакты НКО.</p>
-    <p>Статус относится к данным организации. Он не гарантирует выполнения каждого проекта.</p>
-</dialog>
 <script src="js/main.js" defer></script>
-<dialog class="trust-info report-dialog" aria-labelledby="report-title">
-    <form method="dialog"><button class="dialog__close" aria-label="Закрыть">×</button></form>
-    <h3 id="report-title">Пожаловаться</h3>
-    <p>Демонстрация. Используйте вымышленные данные. Ничего не сохраняется и не отправляется.</p>
-    <form class="demo-form"><label>Причина обращения<textarea required></textarea></label><button class="btn btn_primary">Отправить</button><p role="status"></p></form>
-</dialog>
-
 </body>
 </html>

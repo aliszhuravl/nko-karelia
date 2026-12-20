@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/main.css?v=20261220-projects">
 
-    <title>Регистрация представителя НКО — НКО Карелии</title>
+    <title>Регистрация представителя НКО — НКО Карелии</title>
 </head>
 <body>
-<div class="page-container page-inner page-register" id="top">
+<div class="page-container page-inner structure page-register" id="top">
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="trees" viewBox="0 0 62 48">
     <path fill="#068fed" d="M1 38l7-12H4l8-15 8 15h-4l6 10z"></path>
@@ -41,15 +41,22 @@
     </div>
 </header>
 
-    <main class="page">
-        <div class="page__inner">
-<div class="layout-inner"><nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span> / </span><a href="join.html">Для НКО</a><span> / </span><span>Регистрация представителя НКО</span></nav></div><section class="page__item"><div class="layout-inner"><div class="intro"><h1>Регистрация представителя НКО</h1></div><div class="form-panel form-panel_narrow"><p>Демонстрация. Используйте вымышленные данные. Ничего не сохраняется и не отправляется.</p><form class="demo-form"><p>После регистрации нужно подтвердить почту по ссылке из письма.</p><label>Электронная почта<input type="email" required></label><label>Пароль<input type="password" required></label><label>Повторите пароль<input type="password" required></label><label class="checkbox"><input type="checkbox" required> Согласен на обработку персональных данных</label><button class="btn btn_primary">Зарегистрироваться</button><p role="status"></p></form>Уже есть аккаунт? <a href="login.html">Войти</a></div></div></section>
-        </div>
-    </main>
+    <main class="page structure-main"><div class="layout-inner structure-content ">
+<nav class="breadcrumbs" aria-label="Хлебные крошки"><ol><li><a href="index.html">Главная</a></li><li><a href="join.html">Для НКО</a></li><li aria-current="page">Регистрация представителя НКО</li></ol></nav>
+<div class="split auth"><form class="panel demo" method="dialog" autocomplete="off">
+      <h2>Регистрация представителя НКО</h2>
+      <p class="note">Демонстрация. Используйте вымышленные данные. Ничего не сохраняется и не отправляется.</p>
+      <p>После регистрации нужно подтвердить почту по ссылке из письма.</p><label>Электронная почта<input type="email" autocomplete="off" required></label><label>Пароль<input type="password" autocomplete="off" required></label><label>Повторите пароль<input type="password" autocomplete="off" required></label>
+      <label class="agree"><input type="checkbox" required>Даю согласие на обработку данных, которые указываю в этой форме.</label>
+      <button class="btn btn_primary" type="submit">Зарегистрироваться</button>
+      <p role="status" tabindex="-1"></p>
+      <a href="login.html">Уже есть аккаунт? Войти</a>
+    </form><div class="community team" aria-hidden="true"></div></div>
+</div></main>
 <footer class="home-footer" id="contacts">
     <div class="layout-inner home-footer__inner">
         <a class="logo" href="index.html"><img src="img/logo/logo-compact-color.svg" alt="НКО Карелии"></a>
-        <div><h3>О платформе</h3><p>Здесь жители Карелии знакомятся с местными организациями и находят возможности помочь.</p><p>Оператор — АНО ЦТТИ «Фабрика создателей» · ИНН 1000025014</p></div>
+        <div><h3>О платформе</h3><p>Здесь жители Карелии знакомятся с местными организациями и находят возможности помочь.</p><p>Оператор — АНО ЦТТИ «Фабрика создателей»<br>ИНН 1000025014</p></div>
         <div class="home-footer__nav"><a href="catalog.html">Организации</a><a href="help.html">Как помочь</a><a href="projects.html">Проекты</a><a href="join.html">Для НКО</a></div>
         <div class="home-footer__nav"><a href="about.html">О платформе</a><a href="news.html">Новости и мероприятия</a><a href="login.html">Личный кабинет</a><a href="#top">Наверх ↑</a></div>
     </div>
@@ -57,20 +64,6 @@
 </footer>
 
 </div>
-<dialog class="trust-info" aria-labelledby="trust-title">
-    <form method="dialog"><button class="dialog__close" aria-label="Закрыть">×</button></form>
-    <h3 id="trust-title">Что означает статус «Проверена»?</h3>
-    <p>В макете это пример статуса. Проверка конкретной организации не подтверждена.</p>
-    <p>Предлагаем показывать знак после того, как модератор сверит сведения в реестре, документы и контакты НКО.</p>
-    <p>Статус относится к данным организации. Он не гарантирует выполнения каждого проекта.</p>
-</dialog>
 <script src="js/main.js" defer></script>
-<dialog class="trust-info report-dialog" aria-labelledby="report-title">
-    <form method="dialog"><button class="dialog__close" aria-label="Закрыть">×</button></form>
-    <h3 id="report-title">Пожаловаться</h3>
-    <p>Демонстрация. Используйте вымышленные данные. Ничего не сохраняется и не отправляется.</p>
-    <form class="demo-form"><label>Причина обращения<textarea required></textarea></label><button class="btn btn_primary">Отправить</button><p role="status"></p></form>
-</dialog>
-
 </body>
 </html>
